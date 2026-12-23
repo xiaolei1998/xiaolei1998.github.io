@@ -41,15 +41,8 @@
 - title: Teaching Assistant Services
   type: list
   contents:
-    - COMP1048 — Databases and Interfaces
-    - COMP1047 — Systems and Architecture
-
-- title: Open Source Projects
-  type: time_table
-  contents:
-    - title: <a href="https://github.com/xiaolei1998/Meta-Office">Meta-Office</a>
-      year: 2023
-      description: Based on the concept of metaverse, the prototype design of the intelligent office scene is carried out. The system integrates the multi-sensor data collected in real time and projects it into the virtual 3D world. The prototype realizes the interaction between the real user and the virtual world through the IMU sensor and realizes the projection of the real scene to the virtual space scene through the CV module.
+    - COMP1048 — Databases and Interfaces (Fall 2026)
+    - COMP1047 — Systems and Architecture (Spring 2026)
 
 # - title: Honors and Awards
 #   type: time_table
