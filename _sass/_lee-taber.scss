@@ -176,6 +176,48 @@ body {
   }
 }
 
+.post .portfolio-entry {
+  display: block;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 8px;
+  padding: 1rem;
+  color: var(--global-text-color);
+  text-decoration: none;
+}
+
+.portfolio-entry img {
+  display: block;
+  width: 100%;
+}
+
+.portfolio-entry > div {
+  padding: 0 0.35rem 0.3rem;
+}
+
+.post .portfolio-entry h2 {
+  margin: 1.25rem 0 0.4rem;
+}
+
+.portfolio-entry h2 span {
+  float: right;
+  color: var(--global-theme-color);
+}
+
+.portfolio-entry p {
+  margin: 0 0 0.4rem;
+  line-height: 1.5;
+}
+
+.portfolio-entry small {
+  color: var(--global-text-color-light);
+  font-family: Arial, sans-serif;
+}
+
+.post .portfolio-entry:hover,
+.post .portfolio-entry:focus-visible {
+  border-color: var(--global-theme-color);
+}
+
 .rehab-setup {
   margin: 1.75rem 0;
 }
