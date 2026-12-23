@@ -4,7 +4,7 @@
     - name: Full Name
       value: Michelle(Xiaolei) ZHANG
     - name: Languages
-      value: English, Manderin
+      value: English, Mandarin
 
 - title: Education
   type: time_table
@@ -30,12 +30,12 @@
 - title: Experience
   type: time_table
   contents:
-    - title: Parking System Engineer
+    - title: System Engineer
       institution: Bosch GmbH
       year: 2023 - 2025
       description:
-        - Requirements Engineering - Led customer requirements analysis and completed full-chain decomposition and traceability from system requirements to software and testing requirements, achieving a closed-loop requirements engineering process.
-        - Parking function Software Development
+        - Requirements Engineering — Analysed customer needs for automated parking, derived system and software requirements, and traced them to test cases.
+        - Developed software for automated parking functions.
 
     - title: Electronics Engineer (intern)
       institution: SIEMENS Research Institude

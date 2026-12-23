@@ -2,30 +2,13 @@
 layout: default
 ---
 <div class="post home">
-  <article>
-    <header class="research-intro">
-      <p class="home-role">{{ page.subtitle }}</p>
-      <h1>Radar sensing for in-bed rehabilitation</h1>
-      <p>{{ page.intro }}</p>
-      <div class="profile-links">
-        <a href="https://github.com/{{ site.data.socials.github_username }}">GitHub</a>
-        <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}/">LinkedIn</a>
-        <a href="{{ '/cv/' | relative_url }}">View CV</a>
-      </div>
-    </header>
-
-    <section class="featured-paper">
-      <p>UbiComp Companion ’26</p>
-      <h2>
-        <a href="https://doi.org/10.1145/3798063.3837181">mmBedRehab <span aria-hidden="true">↗</span></a>
-      </h2>
-      <div>Two-Branch mmWave Sensing with Sparse Point Clouds and Dense Body-Context Maps for In-Bed Rehabilitation</div>
-    </section>
-
-    {{ content }}
-    {% if page.announcements.enabled %}
-      <h2><a href="{{ '/news/' | relative_url }}">Latest news</a></h2>
-      {% include news.liquid limit=true %}
-    {% endif %}
-  </article>
+  <header class="welcome">
+    <picture>
+      <source srcset="{{ '/assets/img/prof_pic-480.webp' | relative_url }}" type="image/webp">
+      <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Michelle (Xiaolei) Zhang" width="156" fetchpriority="high">
+    </picture>
+    <h1>{{ content | strip_html | strip }}</h1>
+  </header>
+  <h2><a href="{{ '/news/' | relative_url }}">News</a></h2>
+  {% include news.liquid limit=true %}
 </div>
