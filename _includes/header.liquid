@@ -12,6 +12,6 @@
     <a class="{% if page.url contains '/projects/' %}is-active{% endif %}" href="{{ '/projects/' | relative_url }}">Portfolio</a>
     <a class="{% if page.url contains '/cv/' %}is-active{% endif %}" href="{{ '/cv/' | relative_url }}">CV</a>
     <a class="{% if page.url contains '/news/' %}is-active{% endif %}" href="{{ '/news/' | relative_url }}">News</a>
-    <a href="mailto:{{ contact_email }}">Contact</a>
+    <a href="mailto:{{ contact_email }}">Contact <span aria-hidden="true">↗</span></a>
   </nav>
 </header>
