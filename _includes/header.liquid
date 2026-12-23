@@ -1,7 +1,10 @@
 {% assign contact_email = site.data.socials.email | replace: 'DOT', '.' | replace: 'AT', '@' %}
 <header class="site-header" role="banner">
   <div class="site-identity">
-    <a class="site-name" href="{{ '/' | relative_url }}">{{ site.first_name }} {{ site.last_name }}</a>
+    <a class="site-name" href="{{ '/' | relative_url }}">
+      {{- site.first_name }}
+      {{ site.last_name -}}
+    </a>
     <p class="site-tagline">Ph.D. Student · Human-Centred Sensing &amp; AI4Health</p>
   </div>
 

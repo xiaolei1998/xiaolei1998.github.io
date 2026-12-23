@@ -14,29 +14,27 @@
       description:
         - mmWave, FMCW radar in health, AI4Health
 
-    - title: Master Degree 
+    - title: Master Degree
       institution: the National University of Singapore (NUS)
       description:
-        - Master of Science in Computer Engineering 
+        - Master of Science in Computer Engineering
         - Got the opportunity for conducting research around Bio-information, which directs my way to AI4Health
-    
+
     - title: Bachelor Degree
       institution: University of Alberta (UAlberta)
       description:
-        - Bachelor of Science in Computer Engineering 
+        - Bachelor of Science in Computer Engineering
         - Graduate with Distinction (the Highest Honor)
-        - Awarded International Student scholarship for 4 years. 
-
-
+        - Awarded International Student scholarship for 4 years.
 
 - title: Experience
   type: time_table
   contents:
-    - title: Parking System Engineer 
+    - title: Parking System Engineer
       institution: Bosch GmbH
       year: 2023 - 2025
       description:
-        - Requirements Engineering - Led customer requirements analysis and completed full-chain decomposition and traceability from system requirements to software and testing requirements, achieving a closed-loop requirements engineering process. 
+        - Requirements Engineering - Led customer requirements analysis and completed full-chain decomposition and traceability from system requirements to software and testing requirements, achieving a closed-loop requirements engineering process.
         - Parking function Software Development
 
     - title: Electronics Engineer (intern)
@@ -51,7 +49,6 @@
     - title: <a href="https://github.com/xiaolei1998/Meta-Office">Meta-Office</a>
       year: 2023
       description: Based on the concept of metaverse, the prototype design of the intelligent office scene is carried out. The system integrates the multi-sensor data collected in real time and projects it into the virtual 3D world. The prototype realizes the interaction between the real user and the virtual world through the IMU sensor and realizes the projection of the real scene to the virtual space scene through the CV module.
-
 
 # - title: Honors and Awards
 #   type: time_table

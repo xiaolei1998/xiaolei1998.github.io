@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper [mmBedRehab](https://doi.org/10.1145/3798063.3837181) was accepted to *UbiComp Companion ’26* in Shanghai.
+Our paper [mmBedRehab](https://doi.org/10.1145/3798063.3837181) was accepted to _UbiComp Companion ’26_ in Shanghai.

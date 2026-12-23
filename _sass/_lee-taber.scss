@@ -137,7 +137,9 @@ body {
 }
 
 .research-intro h1 {
-  font: bold clamp(2rem, 5vw, 3rem)/1.1 Arial, sans-serif;
+  font:
+    bold clamp(2rem, 5vw, 3rem)/1.1 Arial,
+    sans-serif;
   letter-spacing: -0.045em;
   max-width: 22ch;
   margin-bottom: 1.25rem;
@@ -151,7 +153,9 @@ body {
 .profile-links {
   display: flex;
   gap: 1.5rem;
-  font: bold 0.95rem/2 Arial, sans-serif;
+  font:
+    bold 0.95rem/2 Arial,
+    sans-serif;
 }
 
 .featured-paper {
@@ -164,7 +168,9 @@ body {
 
 .featured-paper p {
   color: var(--global-theme-color);
-  font: bold 0.8rem/1.4 Arial, sans-serif;
+  font:
+    bold 0.8rem/1.4 Arial,
+    sans-serif;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   margin: 0;
