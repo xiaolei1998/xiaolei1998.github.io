@@ -13,6 +13,4 @@ I built a virtual desk in Unity 3D. An inertial measurement unit tracks the user
 
 An Arduino Mega collects motion data. Multithreaded components written in C, Python and C# communicate over serial and TCP connections to update the scene in real time.
 
-{% include figure.liquid path="assets/img/metaOffice/pipeline.png" alt="Data flow from the sensors to Unity" class="img-fluid" %}
-
 [View the project on GitHub](https://github.com/xiaolei1998/Meta-Office)
