@@ -412,25 +412,25 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-my-github-io-web-is-online",
-          title: 'My github.io web is online! 😆',
+            },},{id: "news-i-launched-this-site-to-share-my-research-and-engineering-projects",
+          title: 'I launched this site to share my research and engineering projects.',
           description: "",
-          section: "News",},{id: "news-our-paper-mmbedrehab-two-branch-mmwave-sensing-with-sparse-point-clouds-and-dense-body-context-maps-for-in-bed-rehabilitation-has-been-accepted-to-ubicomp-companion-26-to-be-held-october-11-15-2026-in-shanghai-china",
-          title: 'Our paper, “mmBedRehab: Two-Branch mmWave Sensing with Sparse Point Clouds and Dense Body-Context...',
+          section: "News",},{id: "news-our-paper-mmbedrehab-was-accepted-to-ubicomp-companion-26-in-shanghai",
+          title: 'Our paper mmBedRehab was accepted to UbiComp Companion ’26 in Shanghai.',
           description: "",
-          section: "News",},{id: "projects-virtual-physical-interactive-workspace",
-          title: 'Virtual-Physical Interactive Workspace',
-          description: "intelligent office scene prototype",
+          section: "News",},{id: "projects-meta-office",
+          title: 'Meta-Office',
+          description: "A Unity workspace that mirrors arm movements and objects on a real desk.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project/";
-            },},{id: "projects-run-risc-v-core-on-fpga-evalutation-board",
-          title: 'Run RISC-V core on FPGA evalutation board',
-          description: "what? you mean FPGA can run another standalone soft core?",
+            },},{id: "projects-risc-v-on-fpga",
+          title: 'RISC-V on FPGA',
+          description: "An open-source processor running C programs on a Xilinx FPGA.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_project/";
-            },},{id: "projects-bio-signal-authentication-algorithm",
-          title: 'Bio-signal Authentication Algorithm',
-          description: "Your identity information can be inferred from other biosignals.",
+            },},{id: "projects-body-channel-authentication",
+          title: 'Body-channel authentication',
+          description: "Biometric verification using changes in signal strength across frequencies.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_project/";
             },},];
