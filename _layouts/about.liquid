@@ -2,13 +2,14 @@
 layout: default
 ---
 <div class="post home">
-  <header class="welcome">
+  <article class="welcome">
     <picture>
       <source srcset="{{ '/assets/img/prof_pic-480.webp' | relative_url }}" type="image/webp">
-      <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Michelle (Xiaolei) Zhang" width="156" fetchpriority="high">
+      <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Michelle (Xiaolei) Zhang" width="185" fetchpriority="high">
     </picture>
-    <h1>{{ content | strip_html | strip }}</h1>
-  </header>
+    <h1>Hi, I’m Michelle!</h1>
+    {{ content }}
+  </article>
   <h2><a href="{{ '/news/' | relative_url }}">News</a></h2>
   {% include news.liquid limit=true %}
 </div>

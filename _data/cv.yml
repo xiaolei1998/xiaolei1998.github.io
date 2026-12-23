@@ -12,13 +12,13 @@
     - title: PhD student
       institution: University of Nottingham (UNNC)
       description:
-        - mmWave, FMCW radar in health, AI4Health
+        - Millimetre-wave radar for in-bed rehabilitation
 
     - title: Master Degree
       institution: the National University of Singapore (NUS)
       description:
         - Master of Science in Computer Engineering
-        - Got the opportunity for conducting research around Bio-information, which directs my way to AI4Health
+        - Research on biological signals
 
     - title: Bachelor Degree
       institution: University of Alberta (UAlberta)
@@ -33,15 +33,16 @@
     - title: System Engineer
       institution: Bosch GmbH
       year: 2023 - 2025
-      description:
-        - Requirements Engineering — Analysed customer needs for automated parking, derived system and software requirements, and traced them to test cases.
-        - Developed software for automated parking functions.
 
     - title: Electronics Engineer (intern)
-      institution: SIEMENS Research Institude
+      institution: Siemens Research Institute
       year: 2022
-      description:
-        - Conducted a research-driven project involving the porting of an open-source RISC-V architecture softcore processor onto a Xilinx FPGA-based development board. This endeavor included intricate modifications to bus configurations and addressing hardware compatibility challenges.
+
+- title: Teaching Assistant Services
+  type: list
+  contents:
+    - COMP1048 — Databases and Interfaces
+    - COMP1047 — Systems and Architecture
 
 - title: Open Source Projects
   type: time_table

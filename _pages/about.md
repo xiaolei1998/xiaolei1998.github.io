@@ -6,4 +6,4 @@ announcements:
   limit: 5
 ---
 
-Hi, I’m Michelle!
+{% include_relative about_michelle.md %}
