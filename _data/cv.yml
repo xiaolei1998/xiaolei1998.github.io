@@ -30,7 +30,7 @@
 - title: Experience
   type: time_table
   contents:
-    - title: System Engineer
+    - title: System Engineer (ADAS Parking)
       institution: BOSCH GmbH
       year: 2023 - 2025
 
@@ -70,4 +70,4 @@
 - title: Other Interests
   type: list
   contents:
-    - <u>Hobbies:</u> Dancing.
+    - Dancing
