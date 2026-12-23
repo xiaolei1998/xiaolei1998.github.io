@@ -12,7 +12,7 @@ last_name: Zhang
 contact_note: >
   # You can even add a little note about which of these is the best way to reach you.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Michelle (Xiaolei) Zhang studies how millimetre-wave radar can track movement during rehabilitation at the University of Nottingham Ningbo China.
+  Michelle (Xiaolei) Zhang is a PhD student at the University of Nottingham Ningbo China. She uses sensors to build tools that support everyday wellbeing.
 footer_text:
 keywords: Michelle Zhang, Xiaolei Zhang, mmWave radar, in-bed rehabilitation, computer engineering
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
