@@ -1,28 +1,14 @@
 ---
 layout: page
-title: Run RISC-V core on FPGA evalutation board 
-description: what? you mean FPGA can run another standalone soft core? 
+title: RISC-V on FPGA
+description: An open-source processor running C programs on a Xilinx FPGA.
 img: assets/img/HBSoC/evb.png
 importance: 2
 category: work
-giscus_comments: true
 ---
 
-Project Overview:
-Ported an open-source RISC-V soft-core microprocessor onto the Xilinx FPGA development platform, successfully extending the computational capabilities of a parent-child development board. Optimized the collaboration between the soft-core and onboard resources to ensure stable system operation.
+I ported a RISC-V soft core to a Xilinx development board. To connect the processor to memory and peripherals, I configured the buses, synchronised clocks and integrated Xilinx DMA, AXI GPIO and AXI BRAM components.
 
+{% include figure.liquid path="assets/img/HBSoC/hbsoc.png" alt="Schematic of the RISC-V system on the FPGA" class="img-fluid" %}
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/HBSoC/hbsoc.png" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    System schematic view
-</div>
-
-
-Engineered the porting of an open-source RISC-V soft-core microprocessor onto a Xilinx FPGA platform, unlocking additional computational power on a parent-child development board while finely tuning the synergy between the soft-core and onboard resources for rock-solid performance. Overcame complex hardware compatibility challenges by optimizing bus configurations, synchronizing clocks, and integrating Xilinx IP cores (DMA, AXI-GPIO, AXI-BRAM) for flawless peripheral communication. 
-
-
-Verified the system’s integrity using oscilloscopes, multimeters, and JTAG debugging, successfully running C-language executables on the soft-core and laying the groundwork for advanced heterogeneous system development. This project not only formalized a reliable methodology for FPGA-based RISC-V soft-core deployment but also demonstrated scalable, high-performance embedded system design in practice. 
+I used an oscilloscope, a multimeter and JTAG debugging to check the hardware and verify that the processor could run C programs.

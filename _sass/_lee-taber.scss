@@ -10,13 +10,13 @@ html[data-theme="dark"] {
   --global-card-bg-color: #fcfbf7;
   --global-code-bg-color: #f3f1eb;
   --global-text-color: #1e2722;
-  --global-text-color-light: #69746d;
+  --global-text-color-light: #54635a;
   --global-theme-color: #2e7045;
   --global-hover-color: #174d2f;
   --global-hover-text-color: #ffffff;
   --global-divider-color: #d9ddd7;
   --global-footer-bg-color: #fcfbf7;
-  --global-footer-text-color: #69746d;
+  --global-footer-text-color: #54635a;
   --global-footer-link-color: #2e7045;
 }
 
@@ -30,7 +30,7 @@ body {
 .site-header {
   margin: 0 auto;
   max-width: 1180px;
-  padding: 4.75rem 2rem 2.25rem;
+  padding: 3rem 2rem 1rem;
   text-align: center;
 }
 
@@ -90,7 +90,7 @@ body {
 .site-main {
   margin: 0 auto;
   min-height: calc(100vh - 330px);
-  padding: 2.6rem 2rem 4.25rem;
+  padding: 1rem 2rem 4.25rem;
 }
 
 .post {
@@ -136,10 +136,82 @@ body {
   padding-bottom: 1.05rem;
 }
 
-.home-copy > p:first-child {
+.research-intro h1 {
+  font: bold clamp(2rem, 5vw, 3rem)/1.1 Arial, sans-serif;
+  letter-spacing: -0.045em;
+  max-width: 22ch;
+  margin-bottom: 1.25rem;
+}
+
+.research-intro > p:not(.home-role) {
+  font-size: clamp(1.13rem, 2.2vw, 1.35rem);
+  line-height: 1.55;
+}
+
+.profile-links {
+  display: flex;
+  gap: 1.5rem;
+  font: bold 0.95rem/2 Arial, sans-serif;
+}
+
+.featured-paper {
+  background: #edf2e9;
+  border-left: 3px solid var(--global-theme-color);
+  margin: 2rem 0;
+  padding: 1.3rem 1.6rem;
+  line-height: 1.5;
+}
+
+.featured-paper p {
+  color: var(--global-theme-color);
+  font: bold 0.8rem/1.4 Arial, sans-serif;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.home .featured-paper h2,
+.post .work-item h2 {
+  margin: 0.45rem 0;
+}
+
+.featured-paper a:hover,
+.work-item:hover h2 {
+  text-decoration: underline;
+}
+
+.work-item {
+  display: grid;
+  grid-template-columns: 30% 1fr;
+  align-items: center;
+  gap: 2rem;
+  border-bottom: 1px solid var(--global-divider-color);
+  padding: 1.5rem 0;
+}
+
+.work-item img {
+  width: 100%;
+  height: 145px;
+  object-fit: contain;
+  background: white;
+}
+
+.work-item p {
   color: var(--global-text-color);
-  font-size: clamp(1.3rem, 2.5vw, 1.62rem);
-  line-height: 1.65;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.work-item span,
+.featured-paper span {
+  color: var(--global-theme-color);
+}
+
+@media (max-width: 575px) {
+  .work-item {
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+  }
 }
 
 .post h2,

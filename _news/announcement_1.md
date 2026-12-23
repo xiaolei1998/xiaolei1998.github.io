@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-My github.io web is online! 😆
+I launched this site to share my research and engineering projects.

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper, <a href="https://doi.org/10.1145/3798063.3837181">“mmBedRehab: Two-Branch mmWave Sensing with Sparse Point Clouds and Dense Body-Context Maps for In-Bed Rehabilitation”</a>, has been accepted to <em>UbiComp Companion ’26</em>, to be held October 11–15, 2026, in Shanghai, China.
+Our paper [mmBedRehab](https://doi.org/10.1145/3798063.3837181) was accepted to *UbiComp Companion ’26* in Shanghai.
