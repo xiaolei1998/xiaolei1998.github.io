@@ -1,3 +1,5 @@
-I am currently pursuing a Ph.D. at the University of Nottingham(UNNC). I hold a Bachelor’s degree in Computer Engineering with distinction from the University of Alberta(UAlberta), Canada, and a Master’s degree in Computer Engineering from the National University of Singapore(NUS). Prior to my doctoral studies, I spent two years at Bosch GmbH as a System Engineer, where I specialized in Advanced Driver Assistance Systems (ADAS), particularly in the domain of automated parking.
+I’m a PhD student in Computer Science at the University of Nottingham Ningbo China. I use millimetre-wave radar to study how people move when they do [rehabilitation exercises in bed](/projects/).
 
-My current research interests lie in sensor technologies, AI4Health, AI4Science, and intelligent wellbeing systems.
+Before my PhD, I spent two years at Bosch as a system engineer. I studied Computer Engineering at the University of Alberta, where I graduated with distinction, and then earned my master’s in the same field at the National University of Singapore.
+
+Outside of research, I like to dance.
