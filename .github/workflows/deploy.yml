@@ -61,6 +61,10 @@ on:
       - "!README.md"
   workflow_dispatch:
 
+concurrency:
+  group: deploy-site-${{ github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: write
 
@@ -98,8 +102,15 @@ jobs:
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
-      - name: Deploy 🚀
+      - name: Check branch head before publishing
         if: github.event_name != 'pull_request'
+        id: head
+        run: |
+          latest=$(git ls-remote --exit-code origin "$GITHUB_REF" | cut -f1)
+          test -n "$latest"
+          echo "sha=$latest" >> "$GITHUB_OUTPUT"
+      - name: Deploy 🚀
+        if: github.event_name != 'pull_request' && steps.head.outputs.sha == github.sha
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           folder: _site
