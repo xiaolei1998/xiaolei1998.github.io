@@ -41,8 +41,8 @@
 - title: Teaching Assistant Services
   type: list
   contents:
-    - COMP1048 — Databases and Interfaces (Fall 2026)
-    - COMP1047 — Systems and Architecture (Spring 2026)
+    - COMP1048 — Databases and Interfaces
+    - COMP1047 — Systems and Architecture
 
 # - title: Honors and Awards
 #   type: time_table
@@ -67,11 +67,6 @@
 #         - Description 1.
 #         - Description 2.
 
-- title: Other Interests
-  type: list
-  contents:
-    - Dancing
-
 - title: Unofficial Collaborators
   type: fellows
   contents:
@@ -87,3 +82,8 @@
       width: 960
       height: 1282
       alt: Kidodo under a cat tree beside a plush chicken
+
+- title: Other Interests
+  type: list
+  contents:
+    - Dancing
