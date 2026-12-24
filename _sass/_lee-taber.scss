@@ -496,3 +496,49 @@ body {
     padding-bottom: 1rem;
   }
 }
+
+.pawsdoc-team {
+  display: flex;
+  gap: 1.25rem;
+  padding: 0.8rem 0;
+  text-align: center;
+}
+
+.pawsdoc-team figure {
+  flex-basis: 0;
+  min-width: 0;
+  margin: 0;
+}
+
+.pawsdoc-team img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 0.75rem;
+}
+
+@media (max-width: 575px) {
+  .pawsdoc-team {
+    flex-direction: column;
+  }
+
+  .pawsdoc-team figure {
+    flex-basis: auto;
+  }
+}
+
+.pawsdoc-team figcaption {
+  color: var(--global-text-color-light);
+  font:
+    0.93rem/1.5 "Segoe UI",
+    Arial,
+    sans-serif;
+}
+
+.pawsdoc-team strong {
+  display: block;
+  color: var(--global-theme-color);
+  font:
+    normal 1.45rem/1.4 Georgia,
+    serif;
+}

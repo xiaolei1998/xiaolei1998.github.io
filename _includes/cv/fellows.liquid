@@ -1,0 +1,11 @@
+<div class="pawsdoc-team">
+  {% for fellow in entry.contents %}
+    <figure style="flex-grow: {{ fellow.width | times: 1.0 | divided_by: fellow.height }}">
+      <img src="{{ fellow.photo | relative_url }}" width="{{ fellow.width }}" height="{{ fellow.height }}" alt="{{ fellow.alt }}" loading="lazy">
+      <figcaption>
+        <strong>{{ fellow.name }}</strong>
+        {{ fellow.role }}
+      </figcaption>
+    </figure>
+  {% endfor %}
+</div>

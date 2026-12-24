@@ -71,3 +71,19 @@
   type: list
   contents:
     - Dancing
+
+- title: Research Team
+  type: fellows
+  contents:
+    - name: Oreo
+      role: Senior Pawsdoc Fellow
+      photo: /assets/img/oreo.jpg
+      width: 1280
+      height: 1327
+      alt: Oreo on an office chair beside a desk with a laptop and monitor
+    - name: Kidodo
+      role: Junior Pawsdoc Fellow
+      photo: /assets/img/kidodo.jpg
+      width: 960
+      height: 1282
+      alt: Kidodo under a cat tree beside a plush chicken
