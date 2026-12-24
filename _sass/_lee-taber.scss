@@ -550,8 +550,19 @@ body {
   margin-bottom: 0.5rem;
 }
 
-.interest-photos img {
+.interest-photo {
   flex-basis: 0;
   min-width: 0;
+  overflow: hidden;
+}
+
+.interest-photo img {
+  display: block;
+  width: 100%;
   height: auto;
+}
+
+.interest-photo:nth-child(3) img {
+  transform: scale(1.12);
+  transform-origin: 35% bottom;
 }

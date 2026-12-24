@@ -6,14 +6,15 @@
 {% if entry.photos %}
   <div class="interest-photos">
     {% for photo in entry.photos %}
-      <img
-        src="{{ photo.path | relative_url }}"
-        alt="{{ photo.alt }}"
-        width="{{ photo.width }}"
-        height="{{ photo.height }}"
-        loading="lazy"
-        style="flex-grow: {{ photo.width | times: 1.0 | divided_by: photo.height }}"
-      >
+      <div class="interest-photo" style="flex-grow: {{ photo.width | times: 1.0 | divided_by: photo.height }}">
+        <img
+          src="{{ photo.path | relative_url }}"
+          alt="{{ photo.alt }}"
+          width="{{ photo.width }}"
+          height="{{ photo.height }}"
+          loading="lazy"
+        >
+      </div>
     {% endfor %}
   </div>
 {% endif %}
