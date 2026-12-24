@@ -542,3 +542,16 @@ body {
     normal 1.45rem/1.4 Georgia,
     serif;
 }
+
+.interest-photos {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(4px, 1vw, 12px);
+  margin-bottom: 0.5rem;
+}
+
+.interest-photos img {
+  flex-basis: 0;
+  min-width: 0;
+  height: auto;
+}

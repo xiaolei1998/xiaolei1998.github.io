@@ -3,3 +3,17 @@
     <li class="list-group-item">{{ content }}</li>
   {% endfor %}
 </ul>
+{% if entry.photos %}
+  <div class="interest-photos">
+    {% for photo in entry.photos %}
+      <img
+        src="{{ photo.path | relative_url }}"
+        alt="{{ photo.alt }}"
+        width="{{ photo.width }}"
+        height="{{ photo.height }}"
+        loading="lazy"
+        style="flex-grow: {{ photo.width | times: 1.0 | divided_by: photo.height }}"
+      >
+    {% endfor %}
+  </div>
+{% endif %}

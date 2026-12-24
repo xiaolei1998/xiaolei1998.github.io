@@ -87,3 +87,16 @@
   type: list
   contents:
     - Dancing
+  photos:
+    - path: /assets/img/dance-1.jpg
+      width: 735
+      height: 905
+      alt: A backbend with one arm extended in front of the studio curtains
+    - path: /assets/img/dance-2.jpg
+      width: 1259
+      height: 1873
+      alt: Holding a standing split in the dance studio
+    - path: /assets/img/dance-3.jpg
+      width: 700
+      height: 1046
+      alt: A high leg extension beside the ballet barre
