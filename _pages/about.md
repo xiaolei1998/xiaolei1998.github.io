@@ -1,7 +1,7 @@
 ---
 layout: about
 title: Home
-seo_title: Xiaolei (Michelle) Zhang | University of Nottingham Ningbo China (UNNC)
+seo_title: Xiaolei Zhang (Michelle) | University of Nottingham Ningbo China
 permalink: /
 announcements:
   limit: 5

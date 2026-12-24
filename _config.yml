@@ -12,7 +12,7 @@ last_name: Zhang
 contact_note: >
   # You can even add a little note about which of these is the best way to reach you.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Xiaolei (Michelle) Zhang is a Computer Science PhD student at the University of Nottingham Ningbo China (UNNC), researching human-centred sensing and wellbeing.
+  Xiaolei Zhang (Michelle) is a Computer Science PhD student at the University of Nottingham Ningbo China (UNNC), researching human-centred sensing and wellbeing.
 footer_text:
 keywords: Michelle Zhang, Xiaolei Zhang, mmWave radar, in-bed rehabilitation, computer engineering
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
