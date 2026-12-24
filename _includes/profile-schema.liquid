@@ -1,0 +1,47 @@
+{% assign home = '/' | absolute_url %}
+{% assign person_id = home | append: '#person' %}
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": {{ home | jsonify }},
+    "name": {{ page.seo_title | jsonify }},
+    "description": {{ site.description | strip | jsonify }},
+    "mainEntity": {
+      "@type": "Person",
+      "@id": {{ person_id | jsonify }},
+      "name": "Xiaolei Zhang",
+      "givenName": "Xiaolei",
+      "familyName": "Zhang",
+      "alternateName": ["Michelle Zhang", "Michelle (Xiaolei) Zhang", "Xiaolei (Michelle) Zhang"],
+      "jobTitle": "PhD Student in Computer Science",
+      "url": {{ home | jsonify }},
+      "image": {{ '/assets/img/prof_pic.jpg' | absolute_url | jsonify }},
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Nottingham Ningbo China",
+        "alternateName": "UNNC",
+        "url": "https://www.nottingham.edu.cn/en/"
+      },
+      "sameAs": [
+        {{ site.data.socials.github_username | prepend: 'https://github.com/' | jsonify }},
+        {{ site.data.socials.linkedin_username | prepend: 'https://www.linkedin.com/in/' | append: '/' | jsonify }}
+      ],
+      "knowsAbout": ["Human-centred sensing", "Millimetre-wave radar", "Wellbeing"]
+    },
+    "mentions": {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.1145/3798063.3837181",
+      "url": "https://doi.org/10.1145/3798063.3837181",
+      "name": "mmBedRehab: Two-Branch mmWave Sensing with Sparse Point Clouds and Dense Body-Context Maps for In-Bed Rehabilitation",
+      "author": [
+        {"@id": {{ person_id | jsonify }}},
+        {"@type": "Person", "name": "Lijie Zheng"},
+        {"@type": "Person", "name": "Renzhi Han"},
+        {"@type": "Person", "name": "Horia A. Maior"},
+        {"@type": "Person", "name": "Matthew Pike"},
+        {"@type": "Person", "name": "Boon Giin Lee"}
+      ]
+    }
+  }
+</script>
